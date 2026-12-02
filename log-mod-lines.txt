@@ -1,0 +1,196 @@
+2.12.2026 09:46:21 [Notification]     ~/work/walkman/walkman/vs/Mods
+2.12.2026 09:46:21 [Server Notification]     ~/work/walkman/walkman/vs/Mods
+2.12.2026 09:46:22 [Notification] External Origins in load order: modorigin@~/work/walkman/walkman/vs/assets/creative/, modorigin@~/work/walkman/walkman/vs/assets/survival/, mod@vintagedoctor_1.9.0.zip, mod@walkman_1.0.2.zip
+2.12.2026 09:46:22 [Notification] Mods, sorted by dependency: game, vintagedoctor, creative, survival, walkman
+2.12.2026 09:46:22 [Server Notification] External Origins in load order: modorigin@~/work/walkman/walkman/vs/assets/creative/, modorigin@~/work/walkman/walkman/vs/assets/survival/, mod@vintagedoctor_1.9.0.zip, mod@walkman_1.0.2.zip
+2.12.2026 09:46:22 [Server Notification] Mods, sorted by dependency: game, vintagedoctor, creative, survival, walkman
+2.12.2026 09:46:22.747 [VerboseDebug] [VSCreativeMod.dll] Check for mod systems in mod ~/work/walkman/walkman/vs/Mods/VSCreativeMod.dll
+2.12.2026 09:46:22.782 [VerboseDebug] [VSCreativeMod.dll] Selected assembly ~/work/walkman/walkman/vs/Mods/VSCreativeMod.dll
+2.12.2026 09:46:22.792 [VerboseDebug] [VSEssentials.dll] Check for mod systems in mod ~/work/walkman/walkman/vs/Mods/VSEssentials.dll
+2.12.2026 09:46:22.810 [VerboseDebug] [VSEssentials.dll] Selected assembly ~/work/walkman/walkman/vs/Mods/VSEssentials.dll
+2.12.2026 09:46:22.811 [VerboseDebug] [VSSurvivalMod.dll] Check for mod systems in mod ~/work/walkman/walkman/vs/Mods/VSSurvivalMod.dll
+2.12.2026 09:46:22.820 [VerboseDebug] [VSSurvivalMod.dll] Selected assembly ~/work/walkman/walkman/vs/Mods/VSSurvivalMod.dll
+2.12.2026 09:46:22.862 [VerboseDebug] [walkman] Check for mod systems in mod /tmp/tmp.LWHZK4fNx3/data/Cache/unpack/walkman_1.0.2.zip_99bb786787c9/Walkman.dll
+2.12.2026 09:46:22.908 [VerboseDebug] [walkman] Loaded assembly /tmp/tmp.LWHZK4fNx3/data/Cache/unpack/walkman_1.0.2.zip_99bb786787c9/Walkman.dll
+2.12.2026 09:46:22.946 [VerboseDebug] Instantiate mod systems for walkman
+2.12.2026 09:46:32 [Notification]         Walkman.WalkmanModSystem
+2.12.2026 09:46:32 [Notification]     Mod 'walkman_1.0.2.zip' (walkman):
+2.12.2026 09:46:32 [Notification] [walkman] SelfTestOnStart is on: the self-test will run once the world is loaded.
+2.12.2026 09:46:32 [Server Notification]         Walkman.WalkmanModSystem
+2.12.2026 09:46:32 [Server Notification]     Mod 'walkman_1.0.2.zip' (walkman):
+2.12.2026 09:46:32 [Server Notification] [walkman] SelfTestOnStart is on: the self-test will run once the world is loaded.
+2.12.2026 09:46:32.335 [VerboseDebug] Starting system: WalkmanModSystem
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] DONE 85 passed, 0 failed (game 1.22.7)
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] INFO fake YouTube Music API on http://127.0.0.1:41073/
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS Walkman crafting recipe loaded with a resolved output
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS a playlist link is a link
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS a real volume replaces the remembered one
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS a seek in the app moves the clock
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS app not running = offline, quickly
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS app says no = denied
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS app's untracked 0 keeps the last known volume
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS broken JSON = nothing playing
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS clean: control characters and spaces
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS clean: cut to 80 characters
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS clean: tags made harmless
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS clock never passes the song's length
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS clock runs while playing
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS connect used our client id
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS connect: token received
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS creative tab name translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS empty body = nothing playing
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS empty packet removes the shared line
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS every Walkman item is in its creative tab
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS first ever reading of 0 is believed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS fresh close position keeps the clock smooth
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS item walkman registered as ItemWalkman
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'gui-help' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'gui-title' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'help-menu' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'help-playpause' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanmenu' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanplay' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'hud-other' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'item-walkman' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'itemdesc-walkman' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'status-needsauth' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS lang 'status-offline' translated
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS like JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS line: empty packet clears
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS line: no artist
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS line: title - artist
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS muted 0 is believed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS new song starts from its own position
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS nothing playing = 204
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS offline status names the address
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS other player's HUD line
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS pause stops at the app's position
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS play a link: queued after the current song, then skipped to it
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS play/pause toggles
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS players share by default
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS recipe ingredient game:clearquartz exists
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS recipe ingredient game:gear-rusty exists
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS recipe ingredient game:ingot-copper exists
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS recipe ingredient game:leather-normal-plain exists
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS repeat JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS repeat switches
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS resume continues from there
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS search result without songs
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS search result: top song id
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS search words are not a link
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS search: top result
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS seek forward sends seconds
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS server allows sharing by default
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS shared line stored on the entity
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS shuffle JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS song JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS song JSON with null album and no isPaused
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS song read with the token
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS stale position from the app is ignored
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS time 0:05
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS time 1:01:01
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS time 3:54
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS token JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS unreadable volume keeps the remembered one
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from ''
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/playlist?list=PL123'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVM'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=short'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://www.youtube.com/watch?feature=share&v=dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://youtu.be/dQw4w9WgXcQ?si=abc'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'https://youtube.com/shorts/dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS video id from 'never gonna give you up'
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS volume JSON parsed
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS volume capped at 100 and read back
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS walkman has a shape
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS walkman in the Walkman creative tab
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS walkman stacks to 1
+2.12.2026 09:46:45 [Notification] [walkman] [selftest] PASS without a token the app answers 401
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] DONE 85 passed, 0 failed (game 1.22.7)
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] INFO fake YouTube Music API on http://127.0.0.1:41073/
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS Walkman crafting recipe loaded with a resolved output
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a playlist link is a link
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a real volume replaces the remembered one
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a seek in the app moves the clock
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app not running = offline, quickly
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app says no = denied
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app's untracked 0 keeps the last known volume
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS broken JSON = nothing playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: control characters and spaces
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: cut to 80 characters
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: tags made harmless
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clock never passes the song's length
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clock runs while playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS connect used our client id
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS connect: token received
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS creative tab name translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS empty body = nothing playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS empty packet removes the shared line
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS every Walkman item is in its creative tab
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS first ever reading of 0 is believed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS fresh close position keeps the clock smooth
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS item walkman registered as ItemWalkman
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'gui-help' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'gui-title' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'help-menu' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'help-playpause' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanmenu' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanplay' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hud-other' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'item-walkman' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'itemdesc-walkman' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'status-needsauth' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'status-offline' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS like JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: empty packet clears
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: no artist
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: title - artist
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS muted 0 is believed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS new song starts from its own position
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS nothing playing = 204
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS offline status names the address
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS other player's HUD line
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS pause stops at the app's position
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS play a link: queued after the current song, then skipped to it
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS play/pause toggles
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS players share by default
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:clearquartz exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:gear-rusty exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:ingot-copper exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:leather-normal-plain exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS repeat JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS repeat switches
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS resume continues from there
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search result without songs
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search result: top song id
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search words are not a link
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search: top result
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS seek forward sends seconds
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS server allows sharing by default
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS shared line stored on the entity
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS shuffle JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song JSON with null album and no isPaused
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song read with the token
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS stale position from the app is ignored
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 0:05
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 1:01:01
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 3:54
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS token JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS unreadable volume keeps the remembered one
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from ''
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/playlist?list=PL123'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVM'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=short'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://www.youtube.com/watch?feature=share&v=dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://youtu.be/dQw4w9WgXcQ?si=abc'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://youtube.com/shorts/dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'never gonna give you up'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS volume JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS volume capped at 100 and read back
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman has a shape
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman in the Walkman creative tab
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman stacks to 1
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS without a token the app answers 401

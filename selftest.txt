@@ -1,0 +1,87 @@
+PASS item walkman registered as ItemWalkman
+PASS walkman in the Walkman creative tab
+PASS walkman has a shape
+PASS walkman stacks to 1
+PASS every Walkman item is in its creative tab
+PASS creative tab name translated
+PASS recipe ingredient game:ingot-copper exists
+PASS recipe ingredient game:gear-rusty exists
+PASS recipe ingredient game:leather-normal-plain exists
+PASS recipe ingredient game:clearquartz exists
+PASS Walkman crafting recipe loaded with a resolved output
+PASS lang 'item-walkman' translated
+PASS lang 'itemdesc-walkman' translated
+PASS lang 'help-playpause' translated
+PASS lang 'help-menu' translated
+PASS lang 'status-offline' translated
+PASS lang 'status-needsauth' translated
+PASS lang 'gui-title' translated
+PASS lang 'gui-help' translated
+PASS lang 'hud-other' translated
+PASS lang 'hotkey-walkmanplay' translated
+PASS lang 'hotkey-walkmanmenu' translated
+PASS other player's HUD line
+PASS offline status names the address
+PASS video id from 'https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVM'
+PASS video id from 'https://www.youtube.com/watch?feature=share&v=dQw4w9WgXcQ'
+PASS video id from 'https://youtu.be/dQw4w9WgXcQ?si=abc'
+PASS video id from 'https://youtube.com/shorts/dQw4w9WgXcQ'
+PASS video id from 'dQw4w9WgXcQ'
+PASS video id from 'https://music.youtube.com/playlist?list=PL123'
+PASS video id from 'never gonna give you up'
+PASS video id from 'https://music.youtube.com/watch?v=short'
+PASS video id from ''
+PASS search words are not a link
+PASS a playlist link is a link
+PASS song JSON parsed
+PASS song JSON with null album and no isPaused
+PASS empty body = nothing playing
+PASS broken JSON = nothing playing
+PASS volume JSON parsed
+PASS app's untracked 0 keeps the last known volume
+PASS muted 0 is believed
+PASS first ever reading of 0 is believed
+PASS a real volume replaces the remembered one
+PASS unreadable volume keeps the remembered one
+PASS shuffle JSON parsed
+PASS repeat JSON parsed
+PASS like JSON parsed
+PASS token JSON parsed
+PASS search result: top song id
+PASS search result without songs
+PASS clock runs while playing
+PASS stale position from the app is ignored
+PASS fresh close position keeps the clock smooth
+PASS a seek in the app moves the clock
+PASS pause stops at the app's position
+PASS resume continues from there
+PASS new song starts from its own position
+PASS clock never passes the song's length
+PASS time 0:05
+PASS time 3:54
+PASS time 1:01:01
+PASS clean: tags made harmless
+PASS clean: control characters and spaces
+PASS clean: cut to 80 characters
+PASS line: title - artist
+PASS line: no artist
+PASS line: empty packet clears
+PASS shared line stored on the entity
+PASS empty packet removes the shared line
+PASS server allows sharing by default
+PASS players share by default
+INFO fake YouTube Music API on http://127.0.0.1:41073/
+PASS without a token the app answers 401
+PASS connect: token received
+PASS connect used our client id
+PASS song read with the token
+PASS play/pause toggles
+PASS volume capped at 100 and read back
+PASS seek forward sends seconds
+PASS play a link: queued after the current song, then skipped to it
+PASS search: top result
+PASS repeat switches
+PASS nothing playing = 204
+PASS app says no = denied
+PASS app not running = offline, quickly
+DONE 85 passed, 0 failed (game 1.22.7)

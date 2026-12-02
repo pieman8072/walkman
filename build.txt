@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored /home/runner/work/walkman/walkman/Walkman.csproj (in 48 ms).
+  Walkman -> /home/runner/work/walkman/walkman/bin/Release/Walkman.dll
+  Zipping directory "/home/runner/work/walkman/walkman/obj/package/" to "/home/runner/work/walkman/walkman/bin/Release/walkman_1.0.2.zip".
+  Packaged mod: /home/runner/work/walkman/walkman/bin/Release/walkman_1.0.2.zip
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:08.23

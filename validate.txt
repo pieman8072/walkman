@@ -1,0 +1,11 @@
+
+OK  assets/walkman/itemtypes/walkman.json: 1 variants expand
+OK  44 lang keys used in C# are translated
+OK  assets/walkman/itemtypes/walkman.json: handbook extraSections keys translated
+OK  assets/walkman/recipes/grid/walkman.json[0]: game:gear-rusty -> vanilla 'gear' exists
+OK  assets/walkman/recipes/grid/walkman.json[0]: game:resin -> vanilla 'resin' exists
+OK  assets/walkman/recipes/grid/walkman.json[0]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/walkman/recipes/grid/walkman.json[0]: game:leather-normal-plain -> vanilla 'leather' exists
+OK  vanilla uses handbook extraSections too (18 files, e.g. assets/survival/itemtypes/resource/charcoal.json)
+
+5 JSON files checked: 0 errors, 0 warnings

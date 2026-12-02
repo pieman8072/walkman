@@ -1,0 +1,150 @@
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemWearableStats
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemEditableBook
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.GenDungeons
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.GenStoryStructures
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.WgenCommandsExt
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.GenDevastationLayer
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.RecipeLoader
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemOreMap
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemSnowballs
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.HumanoidOutfits
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+2.12.2026 09:46:32 [Server Notification]     Mod 'VSCreativeMod.dll' (creative):
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.Core
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+2.12.2026 09:46:32 [Server Notification]         Vintagestory.ServerMods.GenLightCreative
+2.12.2026 09:46:32 [Server Notification]     Mod 'vintagedoctor_1.9.0.zip' (vintagedoctor):
+2.12.2026 09:46:32 [Server Notification]         VintageDoctor.VintageDoctorSystem
+2.12.2026 09:46:32 [Server Notification]     Mod 'walkman_1.0.2.zip' (walkman):
+2.12.2026 09:46:32 [Server Notification]         Walkman.WalkmanModSystem
+2.12.2026 09:46:32 [Server Event] 26 traits loaded from 1 files
+2.12.2026 09:46:32 [Server Event] 6 classes loaded from 1 files
+2.12.2026 09:46:33 [Server Debug] Loading leaf block decay system
+2.12.2026 09:46:33 [Server Debug] Finished loading leaf block decay system
+2.12.2026 09:46:34 [Server Debug] Block simulation loaded blocks
+2.12.2026 09:46:34 [Server Debug] Block simulation loaded items
+2.12.2026 09:46:34 [Server Notification] Server map set
+2.12.2026 09:46:34 [Server Debug] Unique crafting ingredients count: 1887
+2.12.2026 09:46:34 [Server Notification] Entering runphase GameReady
+2.12.2026 09:46:34 [Server Notification] Entering runphase WorldReady
+2.12.2026 09:46:34 [Server Event] Starting world generators...
+2.12.2026 09:46:34 [Server Debug] Dungeon TileGenerator-big66-blastfurnace-main Setting RequireClosed to m-smy,inc-ur-ste,inc-dl-smy,s-lr-wop,m-ste,s-lr-smy,m-ene,66gm,s-ud-smy,c-ul-ste,c-ul-smy,s-lr-ste,m-wop,c-ul-gec,c-ur-smy,inc-dl-wop,c-ul-wop,s-ud-wop,s-ud-ste,c-dl-smy,inc-dr-smy,inc-dr-ste,66gs-lp-rw,,66gc-rp-lw,66gs-rp-lw,66gc-lp-lw,66gc-lp-rw,66gs-lp-lw,epstr-ud-ene,epstd-lr-ene,66gs-rp-rw,66gc-rp-rw,lpctr-ul-ene,lpstd-lr-ene,lpstr-ud-ene,lpctd-ul-ene,rpstd-lr-ene,rpctr-ul-ene,rpstr-ud-ene,rpctd-ul-ene
+2.12.2026 09:46:36 [Server Debug] Dungeon TileGenerator-big66-blastfurnace-main Setting RequireClosed to m-smy,m-ste,s-lr-wop,inc-dl-smy,s-lr-smy,m-ene,66gm,s-ud-smy,c-ul-ste,c-ul-smy,s-lr-ste,m-wop,c-ul-gec,c-ur-smy,inc-dl-wop,c-ul-wop,s-ud-wop,s-ud-ste,inc-dr-smy,,66gc-rp-lw,66gs-lp-lw,epstr-ud-ene,epstd-lr-ene,66gc-lp-lw,66gs-rp-lw,66gc-rp-rw,lpctr-ul-ene,lpstd-lr-ene,lpstr-ud-ene,lpctd-ul-ene,rpstd-lr-ene,rpctr-ul-ene,rpstr-ud-ene,rpctd-ul-ene
+2.12.2026 09:46:37 [Server Notification] Reloaded 35 tree generators
+2.12.2026 09:46:37 [Server Event] Loading 7x7x8 spawn chunks...
+2.12.2026 09:46:37 [Server Event] 0% (49 in queue)
+2.12.2026 09:46:40 [Server Event] 0% (49 in queue)
+2.12.2026 09:46:42 [Server Event] 0% (113 in queue)
+2.12.2026 09:46:43 [Server Event] 0% (165 in queue)
+2.12.2026 09:46:44 [Server Event] Begin game ticking...
+2.12.2026 09:46:44 [Server Notification] Entering runphase RunGame
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS item walkman registered as ItemWalkman
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman in the Walkman creative tab
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman has a shape
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS walkman stacks to 1
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS every Walkman item is in its creative tab
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS creative tab name translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:ingot-copper exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:gear-rusty exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:leather-normal-plain exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS recipe ingredient game:clearquartz exists
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS Walkman crafting recipe loaded with a resolved output
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'item-walkman' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'itemdesc-walkman' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'help-playpause' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'help-menu' translated
+2.12.2026 09:46:45 [Server Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at Vintagestory.API.Config.TranslationService.TryFormat(String value, Object[] args) in VintagestoryApi\Localization\TranslationService.cs:line 227
+2.12.2026 09:46:45 [Server Warning] Translation string format exception thrown for: "YouTube Music app (Pear Desktop) not found at {0}:{1}. Start the app and turn on its API Server plugin."
+   Args were: 
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'status-offline' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'status-needsauth' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'gui-title' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'gui-help' translated
+2.12.2026 09:46:45 [Server Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at Vintagestory.API.Config.TranslationService.TryFormat(String value, Object[] args) in VintagestoryApi\Localization\TranslationService.cs:line 227
+2.12.2026 09:46:45 [Server Warning] Translation string format exception thrown for: "{0} is listening to: {1}"
+   Args were: 
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hud-other' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanplay' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanmenu' translated
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS other player's HUD line
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS offline status names the address
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVM'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://www.youtube.com/watch?feature=share&v=dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://youtu.be/dQw4w9WgXcQ?si=abc'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://youtube.com/shorts/dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'dQw4w9WgXcQ'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/playlist?list=PL123'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'never gonna give you up'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=short'
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS video id from ''
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search words are not a link
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a playlist link is a link
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song JSON with null album and no isPaused
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS empty body = nothing playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS broken JSON = nothing playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS volume JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app's untracked 0 keeps the last known volume
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS muted 0 is believed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS first ever reading of 0 is believed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a real volume replaces the remembered one
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS unreadable volume keeps the remembered one
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS shuffle JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS repeat JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS like JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS token JSON parsed
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search result: top song id
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search result without songs
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clock runs while playing
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS stale position from the app is ignored
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS fresh close position keeps the clock smooth
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS a seek in the app moves the clock
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS pause stops at the app's position
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS resume continues from there
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS new song starts from its own position
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clock never passes the song's length
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 0:05
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 3:54
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS time 1:01:01
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: tags made harmless
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: control characters and spaces
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS clean: cut to 80 characters
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: title - artist
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: no artist
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS line: empty packet clears
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS shared line stored on the entity
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS empty packet removes the shared line
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS server allows sharing by default
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS players share by default
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] INFO fake YouTube Music API on http://127.0.0.1:41073/
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS without a token the app answers 401
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS connect: token received
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS connect used our client id
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS song read with the token
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS play/pause toggles
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS volume capped at 100 and read back
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS seek forward sends seconds
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS play a link: queued after the current song, then skipped to it
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS search: top result
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS repeat switches
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS nothing playing = 204
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app says no = denied
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] PASS app not running = offline, quickly
+2.12.2026 09:46:45 [Server Notification] [walkman] [selftest] DONE 85 passed, 0 failed (game 1.22.7)
+2.12.2026 09:46:45 [Server Notification] Starting server threads
+2.12.2026 09:46:45 [Server Event] Dedicated Server now running on Port 42420 and all ips!
+2.12.2026 09:46:45 [Server Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+2.12.2026 09:46:49 [Server Notification] [vintagedoctor] Check-up after start-up: nothing wrong (137 ms to read the logs and folders).
+2.12.2026 09:46:55 [Server Warning] Server overloaded. A tick took 722ms to complete.
