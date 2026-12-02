@@ -18,7 +18,7 @@ namespace Walkman
         public void SetLines(string mine, string other)
         {
             string text = mine == null ? other : other == null ? mine : mine + "\n" + other;
-            int lines = mine != null && other != null ? 2 : 1;
+            int lines = text.Split('\n').Length;
             if (lines != composedLines) Compose(lines);
             SingleComposer.GetDynamicText("text").SetNewText(text);
             if (!IsOpened()) TryOpen();

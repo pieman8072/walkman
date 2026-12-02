@@ -7,7 +7,7 @@ The music plays from the YouTube Music desktop app on your PC, so only you hear 
 ## Setting up (once)
 
 1. Install the free **Pear Desktop** app (a YouTube Music desktop app): https://github.com/pear-devs/pear-desktop, open **Releases** and download the latest version for Windows, Mac or Linux. Sign in to YouTube Music in it. (It used to be called th-ch/youtube-music; that repo is archived and now points here.)
-2. In the app, open **Plugins** and turn on **API Server**. Leave its settings as they are (port 26538).
+2. In the app, open **Plugins** and turn on **API Server**. Leave its settings as they are (port 26538). **Then close and reopen the app once**, so it reports its volume, play position, shuffle, repeat and like state to the Walkman.
 3. In the game, hold the Walkman, **sneak + right-click** and press **Connect**. Pear Desktop asks whether to allow "vintagestory-walkman": click **Allow**. (If the game is fullscreen, Alt+Tab to the app.)
 4. Windows may ask whether to let the app through the firewall. You can say no: the Walkman talks to it on the same PC, which the firewall doesn't block. Only allow it (private networks) if the game runs on a different computer.
 

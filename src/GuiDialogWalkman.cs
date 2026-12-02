@@ -13,6 +13,7 @@ namespace Walkman
         private readonly WalkmanClient wm;
         private long tickId;
         private long userVolumeUntilMs;
+        private int sliderShows = -1;
         private bool composed;
 
         public override string ToggleKeyCombinationCode => null;
@@ -122,7 +123,8 @@ namespace Walkman
                 .EndChildElements()
                 .Compose();
 
-            SingleComposer.GetSlider("volume").SetValues(Math.Max(0, wm.Volume), 0, 100, 1, "%");
+            sliderShows = Math.Max(0, wm.Volume);
+            SingleComposer.GetSlider("volume").SetValues(sliderShows, 0, 100, 1, "%");
             SingleComposer.GetSwitch("share").SetValue(wm.Config.ShareNowPlaying);
             SingleComposer.GetSwitch("hud").SetValue(wm.Config.ShowHudWhenHeld);
             SingleComposer.GetSwitch("hudalways").SetValue(wm.Config.ShowHudAlways);
@@ -135,6 +137,7 @@ namespace Walkman
         private bool OnVolume(int v)
         {
             userVolumeUntilMs = capi.ElapsedMilliseconds + 2000;
+            sliderShows = v;
             wm.SetVolume(v);
             return true;
         }
@@ -163,9 +166,9 @@ namespace Walkman
             if (!composed || SingleComposer == null) return;
             SongInfo s = wm.Status == YtmStatus.Connected ? wm.Song : null;
             SingleComposer.GetDynamicText("status").SetNewText(wm.Connecting ? Lang.Get("walkman:msg-connecting") : wm.StatusText());
-            SingleComposer.GetDynamicText("title").SetNewText(s == null ? "" : NowPlaying.Clean(s.Title, 60));
-            string artist = s == null ? "" : NowPlaying.Clean(s.Artist, 50)
-                + (string.IsNullOrEmpty(s.Album) ? "" : " - " + NowPlaying.Clean(s.Album, 40));
+            SingleComposer.GetDynamicText("title").SetNewText(s == null ? "" : NowPlaying.Clean(s.Title, 34));
+            string artist = s == null ? "" : NowPlaying.Clean(s.Artist, 40)
+                + (string.IsNullOrEmpty(s.Album) ? "" : " - " + NowPlaying.Clean(s.Album, 20));
             SingleComposer.GetDynamicText("artist").SetNewText(artist);
             double dur = s?.Duration ?? 0;
             SingleComposer.GetStatbar("progress").SetValues((float)(dur > 0 ? wm.ElapsedNow : 0), 0, (float)Math.Max(1, dur));
@@ -173,8 +176,11 @@ namespace Walkman
                 (s.IsPaused ? Lang.Get("walkman:gui-paused") + "   " : "")
                 + YtmJson.FormatTime(wm.ElapsedNow) + " / " + YtmJson.FormatTime(dur));
 
-            if (wm.Volume >= 0 && capi.ElapsedMilliseconds > userVolumeUntilMs)
+            if (wm.Volume >= 0 && wm.Volume != sliderShows && capi.ElapsedMilliseconds > userVolumeUntilMs)
+            {
+                sliderShows = wm.Volume;
                 SingleComposer.GetSlider("volume").SetValues(wm.Volume, 0, 100, 1, "%");
+            }
 
             SingleComposer.GetDynamicText("states").SetNewText(s == null ? "" : StatesLine());
             SingleComposer.GetDynamicText("message").SetNewText(wm.Message ?? "");

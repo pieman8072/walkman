@@ -3,7 +3,7 @@
   "modid": "walkman",
   "name": "Walkman",
   "description": "A Walkman that remote-controls YouTube Music on your PC: see the song, play, pause, skip, change volume and more in game.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "authors": [
     "pieman8072"
   ],

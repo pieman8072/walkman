@@ -60,6 +60,18 @@ namespace Walkman
             return (int)Math.Round(Math.Clamp((double)t, 0, 100));
         }
 
+        /// <summary>
+        /// Pear Desktop answers {"state":0,"isMuted":false} when it isn't tracking the volume (the API Server plugin was
+        /// turned on after the player loaded, until the app restarts). So an unmuted 0 is only believed when the Walkman
+        /// knows nothing better; otherwise the last known volume stays. Returns -1 for "no volume known".
+        /// </summary>
+        public static int TrustedVolume(int reported, bool muted, int lastKnown)
+        {
+            if (reported < 0) return lastKnown;
+            if (reported == 0 && !muted && lastKnown > 0) return lastKnown;
+            return reported;
+        }
+
         /// <summary>GET /shuffle: {"state": bool|null}.</summary>
         public static bool? ParseShuffle(string json)
         {

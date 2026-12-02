@@ -2,6 +2,17 @@
 
 All notable changes to the Walkman mod. Format: [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.2] - 2026-12-02
+
+### Fixed
+- **The Walkman now shows your real volume and remembers it.** The volume slider used to start at 0 and never picked up the app's volume. The Walkman now keeps the last volume it knew between game sessions.
+- **The play time stays right.** The Walkman now keeps its own clock for the song and only follows the app when you seek or pause, so the time no longer sticks or drifts.
+- **Long song names no longer spill out of the box** at the top of the screen. It now shows the title on one line and the artist with the time on a second, each shortened with … when too long. The menu shortens long titles too.
+- **The volume slider no longer jumps back while you look at the menu.** It only moves when the volume really changes.
+
+### Changed
+- **Setup tip:** after turning on the API Server plugin, restart Pear Desktop once. Until then the app doesn't report its volume, play position, shuffle, repeat or like state.
+
 ## [1.0.1] - 2026-12-02
 
 ### Changed

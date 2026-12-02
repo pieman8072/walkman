@@ -25,6 +25,9 @@ namespace Walkman
 
         /// <summary>Show it whenever a Walkman is anywhere in the hotbar or backpack, not only in your hand.</summary>
         public bool ShowHudAlways { get; set; } = false;
+
+        /// <summary>Last volume the Walkman knew (0-100, -1 = never), shown until the app reports a real one.</summary>
+        public int LastVolume { get; set; } = -1;
     }
 
     /// <summary>
@@ -65,6 +68,7 @@ namespace Walkman
         private bool disposed;
         private long tickId, hudTickId;
 
+        private readonly PlayClock clock = new PlayClock();
         private GuiDialogWalkman dialog;
         private HudWalkman hud;
 
@@ -83,6 +87,7 @@ namespace Walkman
                 Config = new ClientConfig();
             }
             SaveConfig();
+            Volume = Config.LastVolume;
             Ytm = new YtmClient(Config.Host, Config.Port, Config.Token);
 
             RegisterHotkeys();
@@ -139,6 +144,7 @@ namespace Walkman
             {
                 int v = pendingVolume;
                 pendingVolume = -1;
+                if (Config.LastVolume != v) { Config.LastVolume = v; SaveConfig(); }
                 Run(y => y.SetVolume(v), null, false);
             }
 
@@ -187,13 +193,19 @@ namespace Walkman
                 SongInfo s = song.Status == 204 ? null : YtmJson.ParseSong(song.Body);
                 Song = s;
                 SongReceivedMs = capi.ElapsedMilliseconds;
+                if (s == null) clock.Reset();
+                else clock.Update(s.VideoId + "|" + s.Title, s.Elapsed, s.IsPaused, s.Duration, SongReceivedMs);
                 if (full)
                 {
                     if (vol.Ok)
                     {
-                        int v = YtmJson.ParseVolume(vol.Body, out bool m);
-                        if (v >= 0) Volume = v;
+                        int v = YtmJson.TrustedVolume(YtmJson.ParseVolume(vol.Body, out bool m), m, Config.LastVolume);
                         Muted = m;
+                        if (v >= 0 && pendingVolume < 0)
+                        {
+                            Volume = v;
+                            if (v != Config.LastVolume) { Config.LastVolume = v; SaveConfig(); }
+                        }
                     }
                     if (shuf.Ok) Shuffle = YtmJson.ParseShuffle(shuf.Body);
                     if (rep.Ok) Repeat = YtmJson.ParseRepeat(rep.Body);
@@ -209,16 +221,7 @@ namespace Walkman
         }
 
         /// <summary>Seconds into the current song, moving on between polls while it plays.</summary>
-        public double ElapsedNow
-        {
-            get
-            {
-                if (Song == null) return 0;
-                double e = Song.Elapsed;
-                if (!Song.IsPaused) e += (capi.ElapsedMilliseconds - SongReceivedMs) / 1000.0;
-                return Song.Duration > 0 ? Math.Min(e, Song.Duration) : e;
-            }
-        }
+        public double ElapsedNow => Song == null ? 0 : clock.At(capi.ElapsedMilliseconds);
 
         // ---------------- commands ----------------
 
@@ -422,16 +425,23 @@ namespace Walkman
             bool show = Config.ShowHudAlways ? IsCarried : Config.ShowHudWhenHeld && IsHeld;
             if (show && !DialogOpen)
             {
-                mine = NowPlayingLine();
-                if (Status == YtmStatus.Connected && Song != null && Song.Duration > 0)
-                    mine += "   " + YtmJson.FormatTime(ElapsedNow) + " / " + YtmJson.FormatTime(Song.Duration);
+                // Two short lines (title / artist + time), each cut to fit the box, so nothing wraps out of it.
+                if (Status == YtmStatus.Connected && Song != null)
+                {
+                    mine = Lang.Get(Song.IsPaused ? "walkman:hud-paused" : "walkman:hud-playing", NowPlaying.Clean(Song.Title, 46));
+                    string second = NowPlaying.Clean(Song.Artist, 40);
+                    if (Song.Duration > 0)
+                        second += (second.Length > 0 ? "   " : "") + YtmJson.FormatTime(ElapsedNow) + " / " + YtmJson.FormatTime(Song.Duration);
+                    if (second.Length > 0) mine += "\n" + second;
+                }
+                else mine = NowPlaying.Clean(StatusText(), 56);
             }
             Entity looked = capi.World?.Player?.CurrentEntitySelection?.Entity;
             if (looked is EntityPlayer ep && ep.EntityId != capi.World.Player.Entity?.EntityId)
             {
                 string line = ep.WatchedAttributes?.GetString(WalkmanModSystem.NowPlayingAttr);
                 if (!string.IsNullOrEmpty(line))
-                    other = Lang.Get("walkman:hud-other", ep.Player?.PlayerName ?? ep.GetName(), NowPlaying.Clean(line, 170));
+                    other = NowPlaying.Clean(Lang.Get("walkman:hud-other", ep.Player?.PlayerName ?? ep.GetName(), line), 56);
             }
             if (mine == null && other == null)
             {

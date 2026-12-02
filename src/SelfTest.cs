@@ -138,6 +138,11 @@ namespace Walkman
 
             int v = YtmJson.ParseVolume("{\"state\":42.6,\"isMuted\":true}", out bool muted);
             Check("volume JSON parsed", v == 43 && muted, $"{v} {muted}");
+            Check("app's untracked 0 keeps the last known volume", YtmJson.TrustedVolume(0, false, 65) == 65, YtmJson.TrustedVolume(0, false, 65).ToString());
+            Check("muted 0 is believed", YtmJson.TrustedVolume(0, true, 65) == 0, "");
+            Check("first ever reading of 0 is believed", YtmJson.TrustedVolume(0, false, -1) == 0, "");
+            Check("a real volume replaces the remembered one", YtmJson.TrustedVolume(30, false, 65) == 30, "");
+            Check("unreadable volume keeps the remembered one", YtmJson.TrustedVolume(-1, false, 65) == 65, "");
             Check("shuffle JSON parsed", YtmJson.ParseShuffle("{\"state\":true}") == true && YtmJson.ParseShuffle("{\"state\":null}") == null, "");
             Check("repeat JSON parsed", YtmJson.ParseRepeat("{\"mode\":\"ONE\"}") == "ONE", "");
             Check("like JSON parsed", YtmJson.ParseLike("{\"state\":\"LIKE\"}") == "LIKE" && YtmJson.ParseLike("{\"state\":null}") == null, "");
@@ -146,9 +151,30 @@ namespace Walkman
                 YtmJson.FirstVideoIdInSearch(FakeYtm.SearchJson) ?? "null");
             Check("search result without songs", YtmJson.FirstVideoIdInSearch("{\"contents\":{}}") == null, "");
 
+            RunClockTests();
             Check("time 0:05", YtmJson.FormatTime(5.9) == "0:05", YtmJson.FormatTime(5.9));
             Check("time 3:54", YtmJson.FormatTime(234) == "3:54", YtmJson.FormatTime(234));
             Check("time 1:01:01", YtmJson.FormatTime(3661) == "1:01:01", YtmJson.FormatTime(3661));
+        }
+
+        private void RunClockTests()
+        {
+            var c = new PlayClock();
+            c.Update("a", 10, false, 200, 0);
+            Check("clock runs while playing", Math.Abs(c.At(5000) - 15) < 0.01, c.At(5000).ToString());
+            c.Update("a", 10, false, 200, 5000); // stale report from the app
+            Check("stale position from the app is ignored", Math.Abs(c.At(6000) - 16) < 0.01, c.At(6000).ToString());
+            c.Update("a", 17, false, 200, 7000); // fresh report, close to ours
+            Check("fresh close position keeps the clock smooth", Math.Abs(c.At(7000) - 17) < 0.01, c.At(7000).ToString());
+            c.Update("a", 120, false, 200, 8000); // seek
+            Check("a seek in the app moves the clock", Math.Abs(c.At(8000) - 120) < 0.01, c.At(8000).ToString());
+            c.Update("a", 125, true, 200, 13000); // paused
+            Check("pause stops at the app's position", Math.Abs(c.At(20000) - 125) < 0.01, c.At(20000).ToString());
+            c.Update("a", 125, false, 200, 30000); // resumed, report unchanged
+            Check("resume continues from there", Math.Abs(c.At(32000) - 127) < 0.01, c.At(32000).ToString());
+            c.Update("b", 0, false, 180, 33000);
+            Check("new song starts from its own position", Math.Abs(c.At(34000) - 1) < 0.01, c.At(34000).ToString());
+            Check("clock never passes the song's length", Math.Abs(c.At(999000) - 180) < 0.01, c.At(999000).ToString());
         }
 
         // ---------------- sharing ----------------
