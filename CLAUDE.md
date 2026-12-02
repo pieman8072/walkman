@@ -3,10 +3,10 @@
 Follow the project's mod workflow (`claude/mod-workflow.md` in the Claude project): CI build + server test with Vintage Doctor, `[release]` in the commit message to publish, CHANGELOG entry in the same commit.
 
 ## How it works
-- The Walkman is a **remote for the th-ch/youtube-music desktop app** ("API Server" plugin, REST on port 26538, `/api/v1/...`).
+- The Walkman is a **remote for the Pear Desktop app** (pear-devs/pear-desktop, formerly th-ch/youtube-music, archived Dec 2026; API Server plugin unchanged) ("API Server" plugin, REST on port 26538, `/api/v1/...`).
   The user chose this over embedding a browser (Chromium would be 150-250 MB per platform and Google sign-in in embedded
   browsers is unreliable). Ripping audio from YouTube is out (ToS).
-- API reference: `git clone --depth 1 https://github.com/th-ch/youtube-music`, `src/plugins/api-server/backend/routes/control.ts`
+- API reference: `git clone --depth 1 https://github.com/pear-devs/pear-desktop`, `src/plugins/api-server/backend/routes/control.ts`
   and `scheme/`. Auth: `POST /auth/{id}` shows an Allow dialog in the app and returns `{accessToken}` (JWT); every `/api/*` call
   then needs `Authorization: Bearer <token>`. 401 = not allowed / token stale (secret changed) -> Connect again. 204 on `/song` = nothing playing.
   Volume 0-100. `/search` returns YouTube Music's raw search JSON; we take the first `watchEndpoint.videoId`.

@@ -2,10 +2,15 @@
 
 All notable changes to the Walkman mod. Format: [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.1] - 2026-12-02
+
+### Changed
+- **The setup help now points to Pear Desktop.** The YouTube Music desktop app the Walkman works with has been renamed from th-ch/youtube-music to Pear Desktop (github.com/pear-devs/pear-desktop). It works exactly the same; only the name and download page changed.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added
-- **The Walkman: control YouTube Music from inside the game.** Craft it from a rusty gear, resin, a copper ingot and leather. It works as a remote for the YouTube Music desktop app on your computer, so the music comes from the app and only you hear it.
+- **The Walkman: control YouTube Music from inside the game.** Craft it from a rusty gear, resin, a copper ingot and leather. It works as a remote for the Pear Desktop app (YouTube Music) on your computer, so the music comes from the app and only you hear it.
 - **Right-click to play or pause, sneak + right-click for the menu.** The menu shows the song, artist, album and progress, with buttons for previous/next, 10 seconds back/forward, volume, mute, like, dislike, shuffle and repeat.
 - **Play any song.** Paste a YouTube Music or YouTube link, or type what to search for, and it plays right away (or press Queue to add it to the end).
 - **Number pad remote.** While you carry a Walkman: 5 play/pause, 4/6 previous/next, 8/2 volume, 9 like, 0 menu. Change them under Controls.
