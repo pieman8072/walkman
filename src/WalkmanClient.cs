@@ -223,7 +223,7 @@ namespace Walkman
         // ---------------- commands ----------------
 
         /// <summary>Runs a command against the app in the background, then shows its outcome and polls again soon.</summary>
-        public void Run(Func<YtmClient, Task<YtmResponse>> action, string doneLangKey, bool needsSong = false)
+        public void Run(System.Func<YtmClient, Task<YtmResponse>> action, string doneLangKey, bool needsSong = false)
         {
             if (disposed) return;
             if (Status != YtmStatus.Connected && Status != YtmStatus.Unknown)
@@ -454,7 +454,7 @@ namespace Walkman
         }
 
         /// <summary>Hotkeys only do something while a Walkman is in the hotbar or backpack.</summary>
-        private void Hotkey(string code, GlKeys key, Func<bool> action)
+        private void Hotkey(string code, GlKeys key, System.Func<bool> action)
         {
             capi.Input.RegisterHotKey(code, Lang.Get($"walkman:hotkey-{code}"), key, HotkeyType.GUIOrOtherControls);
             capi.Input.SetHotKeyHandler(code, _ =>
