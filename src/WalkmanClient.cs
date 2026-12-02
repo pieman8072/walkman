@@ -109,7 +109,7 @@ namespace Walkman
             {
                 IPlayerInventoryManager inv = capi.World?.Player?.InventoryManager;
                 if (inv == null) return false;
-                foreach (string name in new[] { GlobalConstants.HotBarInvClassName, GlobalConstants.BackpackInvClassName })
+                foreach (string name in new[] { GlobalConstants.hotBarInvClassName, GlobalConstants.backpackInvClassName })
                 {
                     IInventory i = inv.GetOwnInventory(name);
                     if (i == null) continue;
