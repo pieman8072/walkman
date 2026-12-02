@@ -1,0 +1,29 @@
+[
+  {
+    "ingredientPattern": "GR,CL",
+    "width": 2,
+    "height": 2,
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:gear-rusty"
+      },
+      "R": {
+        "type": "item",
+        "code": "game:resin"
+      },
+      "C": {
+        "type": "item",
+        "code": "game:ingot-copper"
+      },
+      "L": {
+        "type": "item",
+        "code": "game:leather-normal-plain"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "walkman:walkman"
+    }
+  }
+]

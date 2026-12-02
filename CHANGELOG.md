@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to the Walkman mod. Format: [Keep a Changelog](https://keepachangelog.com/).
+
+## [1.0.0] - 2026-12-02
+
+### Added
+- **The Walkman: control YouTube Music from inside the game.** Craft it from a rusty gear, resin, a copper ingot and leather. It works as a remote for the YouTube Music desktop app on your computer, so the music comes from the app and only you hear it.
+- **Right-click to play or pause, sneak + right-click for the menu.** The menu shows the song, artist, album and progress, with buttons for previous/next, 10 seconds back/forward, volume, mute, like, dislike, shuffle and repeat.
+- **Play any song.** Paste a YouTube Music or YouTube link, or type what to search for, and it plays right away (or press Queue to add it to the end).
+- **Number pad remote.** While you carry a Walkman: 5 play/pause, 4/6 previous/next, 8/2 volume, 9 like, 0 menu. Change them under Controls.
+- **Now playing at the top of your screen** while you hold the Walkman (switchable, or keep it on while it's only in your hotbar or backpack). The tooltip shows the song too.
+- **Show nearby players what you're listening to.** Players who look at you see the song while it plays. On by default; switch it off in the Walkman's menu. Server owners can turn sharing off with `AllowSharing` in `ModConfig/walkman.json`.
+- Handbook page with the setup steps.

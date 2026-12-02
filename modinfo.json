@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "walkman",
+  "name": "Walkman",
+  "description": "A Walkman that remote-controls YouTube Music on your PC: see the song, play, pause, skip, change volume and more in game.",
+  "version": "1.0.0",
+  "authors": [
+    "pieman8072"
+  ],
+  "side": "Universal",
+  "website": "https://github.com/pieman8072/walkman",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

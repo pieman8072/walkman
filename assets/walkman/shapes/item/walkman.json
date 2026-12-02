@@ -1,0 +1,357 @@
+{
+ "textureWidth": 16,
+ "textureHeight": 16,
+ "textures": {
+  "body": "walkman:item/walkman/body",
+  "front": "walkman:item/walkman/front",
+  "button": "walkman:item/walkman/button",
+  "jack": "walkman:item/walkman/jack"
+ },
+ "elements": [
+  {
+   "name": "Body",
+   "from": [
+    4.5,
+    0,
+    6.75
+   ],
+   "to": [
+    11.5,
+    9.5,
+    9.25
+   ],
+   "faces": {
+    "north": {
+     "texture": "#front",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#front",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#body",
+     "uv": [
+      0,
+      0,
+      2.5,
+      9.5
+     ]
+    },
+    "west": {
+     "texture": "#body",
+     "uv": [
+      0,
+      0,
+      2.5,
+      9.5
+     ]
+    },
+    "up": {
+     "texture": "#body",
+     "uv": [
+      0,
+      0,
+      7.0,
+      2.5
+     ]
+    },
+    "down": {
+     "texture": "#body",
+     "uv": [
+      0,
+      0,
+      7.0,
+      2.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "ButtonPlay",
+   "from": [
+    5,
+    9.5,
+    7.25
+   ],
+   "to": [
+    6.4,
+    10.2,
+    8.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "south": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "east": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "west": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "up": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    },
+    "down": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "ButtonStop",
+   "from": [
+    6.7,
+    9.5,
+    7.25
+   ],
+   "to": [
+    8.1,
+    10.2,
+    8.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "south": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "east": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "west": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "up": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    },
+    "down": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "ButtonFwd",
+   "from": [
+    8.4,
+    9.5,
+    7.25
+   ],
+   "to": [
+    9.8,
+    10.2,
+    8.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "south": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      0.7
+     ]
+    },
+    "east": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "west": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.5,
+      0.7
+     ]
+    },
+    "up": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    },
+    "down": {
+     "texture": "#button",
+     "uv": [
+      0,
+      0,
+      1.4,
+      1.5
+     ]
+    }
+   }
+  },
+  {
+   "name": "Jack",
+   "from": [
+    10.2,
+    9.5,
+    7.6
+   ],
+   "to": [
+    11,
+    10.5,
+    8.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      1.0
+     ]
+    },
+    "south": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      1.0
+     ]
+    },
+    "east": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      1.0
+     ]
+    },
+    "west": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      1.0
+     ]
+    },
+    "up": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      0.8
+     ]
+    },
+    "down": {
+     "texture": "#jack",
+     "uv": [
+      0,
+      0,
+      0.8,
+      0.8
+     ]
+    }
+   }
+  }
+ ]
+}

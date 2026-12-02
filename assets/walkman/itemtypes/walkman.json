@@ -1,0 +1,99 @@
+{
+  "code": "walkman",
+  "class": "walkman.Walkman",
+  "maxstacksize": 1,
+  "shape": {
+    "base": "walkman:item/walkman"
+  },
+  "creativeinventory": {
+    "general": [
+      "*"
+    ],
+    "walkman": [
+      "*"
+    ]
+  },
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "walkman:handbook-walkman-title",
+          "text": "walkman:handbook-walkman-text"
+        }
+      ]
+    }
+  },
+  "guiTransform": {
+    "rotate": true,
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -20,
+      "y": 160,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.28,
+      "z": 0.5
+    },
+    "scale": 2.4
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": -90,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0.5
+    },
+    "scale": 2.6
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.85,
+      "y": -0.15,
+      "z": -0.55
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.2,
+      "z": 0.5
+    },
+    "scale": 0.8
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0.2,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 160,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.3,
+      "z": 0.5
+    },
+    "scale": 1.8
+  }
+}
