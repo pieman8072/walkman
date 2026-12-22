@@ -1,0 +1,9 @@
+== Walkman 1.0.2 ==
+• Log deep scan: Walkman wrote 4 kind(s) of ordinary line(s) that sound like trouble (4 line(s))
+  [walkman] [selftest] PASS broken JSON = nothing playing
+  [walkman] [selftest] PASS stale position from the app is ignored
+  [walkman] [selftest] PASS play a link: queued after the current song, then skipped to it
+  ... and 1 more
+  The mod didn't mark these as errors, so they may be nothing: a setting it filled in by itself, something it skipped on purpose. They are worth a look when the mod misbehaves.
+  Log deep scan: Walkman (/doctor deepscan walkman)
+Everything about Walkman (/doctor mod walkman)
