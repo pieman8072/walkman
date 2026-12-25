@@ -85,6 +85,7 @@ namespace Walkman
             {
                 mod.Logger.Warning("Could not read ModConfig/{0}, using the defaults: {1}", ConfigFile, e.Message);
                 Config = new ClientConfig();
+                KeepUnreadableConfig();
             }
             SaveConfig();
             Volume = Config.LastVolume;
@@ -93,6 +94,17 @@ namespace Walkman
             RegisterHotkeys();
             tickId = capi.Event.RegisterGameTickListener(OnTick, 250);
             hudTickId = capi.Event.RegisterGameTickListener(_ => UpdateHud(), 200);
+        }
+
+        /// <summary>The Walkman saves its settings by itself, so a file it can't read is put aside first (address and token are in it).</summary>
+        private void KeepUnreadableConfig()
+        {
+            try
+            {
+                string path = System.IO.Path.Combine(GamePaths.ModConfig, ConfigFile);
+                if (System.IO.File.Exists(path)) System.IO.File.Copy(path, path + ".unreadable", true);
+            }
+            catch (Exception e) { mod.Logger.Warning("Could not keep a copy of ModConfig/{0}: {1}", ConfigFile, e.Message); }
         }
 
         public void SaveConfig()

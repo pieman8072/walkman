@@ -38,18 +38,20 @@ namespace Walkman
             base.StartServerSide(sapi);
             this.sapi = sapi;
             ServerConfig config = null;
+            bool unreadable = false;
             try
             {
                 config = sapi.LoadModConfig<ServerConfig>(ModId + ".json");
             }
             catch (Exception e)
             {
+                unreadable = true; // keep the file: one typo must not cost the owner all their settings
                 Mod.Logger.Warning("Could not read ModConfig/{0}.json, using the defaults: {1}", ModId, e.Message);
             }
             if (config == null)
             {
                 config = new ServerConfig();
-                try { sapi.StoreModConfig(config, ModId + ".json"); } catch (Exception) { }
+                if (!unreadable) try { sapi.StoreModConfig(config, ModId + ".json"); } catch (Exception) { }
             }
             Config = config;
 

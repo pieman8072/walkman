@@ -116,6 +116,10 @@ namespace Walkman
                 ("  dQw4w9WgXcQ ", "dQw4w9WgXcQ"),
                 ("https://music.youtube.com/playlist?list=PL123", null),
                 ("never gonna give you up", null),
+                ("Radioactive", null),   // eleven letters, but a song title
+                ("radioactive", null),
+                ("RADIOACTIVE", null),
+                ("abcdefghijK", "abcdefghijK"),
                 ("https://music.youtube.com/watch?v=short", null),
                 ("", null)
             };

@@ -94,6 +94,8 @@ namespace Walkman
         }
 
         private static readonly Regex IdRx = new Regex("^[A-Za-z0-9_-]{11}$");
+        /// <summary>Eleven letters that are plainly a word ("Radioactive"), not an id: real ids mix capitals and digits.</summary>
+        private static readonly Regex WordRx = new Regex("^(?:[A-Z]?[a-z]+|[A-Z]+)$");
         private static readonly Regex VParamRx = new Regex(@"[?&]v=([A-Za-z0-9_-]{11})(?:[&#]|$)");
         private static readonly Regex PathIdRx = new Regex(@"(?:youtu\.be/|/shorts/|/embed/|/live/)([A-Za-z0-9_-]{11})(?:[?&#/]|$)");
 
@@ -105,7 +107,7 @@ namespace Walkman
         {
             if (string.IsNullOrWhiteSpace(input)) return null;
             string s = input.Trim();
-            if (IdRx.IsMatch(s)) return s;
+            if (IdRx.IsMatch(s)) return WordRx.IsMatch(s) ? null : s;
             if (!s.Contains("youtu")) return null;
             Match m = VParamRx.Match(s);
             if (m.Success) return m.Groups[1].Value;

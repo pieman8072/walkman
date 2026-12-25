@@ -2,6 +2,12 @@
 
 All notable changes to the Walkman mod. Format: [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.3] - 2026-12-26
+### Fixed
+- **Searching for a single 11-letter word works** ("Radioactive"). It was taken for a video id and failed.
+- If the Walkman can't read its settings file, it keeps a copy (`walkman-client.json.unreadable`) before starting a new one, so the address and the app's permission aren't lost.
+- A typing mistake in the server's `ModConfig/walkman.json` no longer makes the mod overwrite the whole file with the defaults.
+
 ## [1.0.2] - 2026-12-02
 
 ### Fixed
