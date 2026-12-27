@@ -1,0 +1,9 @@
+== Walkman 1.0.3 ==
+• Log deep scan: Walkman wrote 5 kind(s) of ordinary line(s) that sound like trouble (5 line(s))
+  [walkman] [selftest] PASS video id from '99-problems'
+  [walkman] [selftest] PASS broken JSON = nothing playing
+  [walkman] [selftest] PASS stale position from the app is ignored
+  ... and 2 more
+  The mod didn't mark these as errors, so they may be nothing: a setting it filled in by itself, something it skipped on purpose. They are worth a look when the mod misbehaves.
+  Log deep scan: Walkman (/doctor deepscan walkman)
+Everything about Walkman (/doctor mod walkman)

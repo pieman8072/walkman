@@ -1,0 +1,365 @@
+27.12.2026 09:01:54 [Notification] Server logger started.
+27.12.2026 09:01:54 [Notification] Game Version: v1.22.8 (Stable)
+27.12.2026 09:01:54 [Notification] C# Framework: .net 10.0.16
+27.12.2026 09:01:54 [Notification] Zstd Version: 1.5.7
+27.12.2026 09:01:54 [Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+27.12.2026 09:01:54 [Notification] CPU Cores: 4
+27.12.2026 09:01:54 [Notification] CPU: AMD EPYC 7763 64-Core Processor
+27.12.2026 09:01:54 [Notification] Available RAM: 15983 MB
+27.12.2026 09:01:54 [Event] It begins...
+27.12.2026 09:01:54 [Event] Launching server...
+27.12.2026 09:01:54 [Event] It senses...
+27.12.2026 09:01:54 [Event] Server v1.22.8, network v1.22.6, api v1.22.0
+27.12.2026 09:01:54 [Notification] Entering runphase Initialization
+27.12.2026 09:01:54 [Event] Loading configuration...
+27.12.2026 09:01:54 [Notification] Entering runphase Configuration
+27.12.2026 09:01:54 [Notification] serverconfig.json not found, creating new one
+27.12.2026 09:01:55 [Notification] Loading savegame
+27.12.2026 09:01:55 [Notification] Create new save game data. Playstyle: surviveandbuild
+27.12.2026 09:01:55 [Notification] Savegame /tmp/tmp.0iuH5WkBnY/data/Saves/default.vcdbs loaded
+27.12.2026 09:01:55 [Notification] World size = 1024000 256 1024000
+27.12.2026 09:01:55 [Notification] Start discovering assets
+27.12.2026 09:01:55 [Notification] Found 2 base assets in category blocktypes
+27.12.2026 09:01:55 [Notification] Found 0 base assets in category itemtypes
+27.12.2026 09:01:55 [Notification] Found 35 base assets in category lang
+27.12.2026 09:01:55 [Notification] Found 0 base assets in category patches
+27.12.2026 09:01:55 [Notification] Found 24 base assets in category config
+27.12.2026 09:01:55 [Notification] Found 0 base assets in category worldproperties
+27.12.2026 09:01:55 [Notification] Found 1 base assets in category sounds
+27.12.2026 09:01:55 [Notification] Found 230 base assets in category shapes
+27.12.2026 09:01:55 [Notification] Found 21 base assets in category textures
+27.12.2026 09:01:55 [Notification] Found 0 base assets in category recipes
+27.12.2026 09:01:55 [Notification] Found 0 base assets in category worldgen
+27.12.2026 09:01:55 [Notification] Found 3 base assets in category entities
+27.12.2026 09:01:55 [Notification] Found 316 base assets in total
+27.12.2026 09:01:55 [Event] Building assets...
+27.12.2026 09:01:55 [Notification] Entering runphase LoadAssets
+27.12.2026 09:01:55 [Notification] Will search the following paths for mods:
+27.12.2026 09:01:55 [Notification]     ~/work/walkman/walkman/vs/Mods
+27.12.2026 09:01:55 [Notification]     /tmp/tmp.0iuH5WkBnY/data/Mods
+27.12.2026 09:01:55 [Notification] Found 5 mods (0 disabled)
+27.12.2026 09:01:55 [Notification] Mods, sorted by dependency: game, vintagedoctor, creative, survival, walkman
+27.12.2026 09:01:55 [Notification] Instantiated 150 mod systems from 5 enabled mods
+27.12.2026 09:01:55 [Notification] External Origins in load order: modorigin@~/work/walkman/walkman/vs/assets/creative/, modorigin@~/work/walkman/walkman/vs/assets/survival/, mod@vintagedoctor_1.16.0.zip, mod@walkman_1.0.3.zip
+27.12.2026 09:01:55 [Notification] Found 541 external assets in category blocktypes
+27.12.2026 09:01:55 [Notification] Found 316 external assets in category itemtypes
+27.12.2026 09:01:55 [Notification] Found 2 external assets in category lang
+27.12.2026 09:01:55 [Notification] Found 10 external assets in category patches
+27.12.2026 09:01:55 [Notification] Found 129 external assets in category config
+27.12.2026 09:01:55 [Notification] Found 25 external assets in category worldproperties
+27.12.2026 09:01:55 [Notification] Found 1 external assets in category sounds
+27.12.2026 09:01:56 [Notification] Found 6124 external assets in category shapes
+27.12.2026 09:01:56 [Notification] Found 29 external assets in category textures
+27.12.2026 09:01:56 [Notification] Found 420 external assets in category recipes
+27.12.2026 09:01:56 [Notification] Found 1455 external assets in category worldgen
+27.12.2026 09:01:56 [Notification] Found 74 external assets in category entities
+27.12.2026 09:01:56 [Notification] Found 0 external assets in category compatibility
+27.12.2026 09:01:56 [Notification] Reloaded lang file with mod assets
+27.12.2026 09:01:56 [Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+27.12.2026 09:01:56 [Notification] JsonPatch Loader: 14 patches total, successfully applied 14 patches, unmet conditions on 23 patches, no errors
+27.12.2026 09:01:56 [Event] It remembers...
+27.12.2026 09:01:59 [Notification] Loaded 4469 unique items
+27.12.2026 09:01:59 [Event] All that came before...
+27.12.2026 09:02:02 [Notification] Loaded 14089 unique blocks
+27.12.2026 09:02:02 [Notification] Loaded 820 unique entitiess
+27.12.2026 09:02:02 [Notification] BlockLoader: Entities, Blocks and Items loaded
+27.12.2026 09:02:02 [Event] Remapping blocks and items...
+27.12.2026 09:02:02 [Event] 15 cooking recipes loaded
+27.12.2026 09:02:02 [Event] Taste and smell...
+27.12.2026 09:02:02 [Event] 9 metal alloys loaded
+27.12.2026 09:02:02 [Event] Glimmers in the soil...
+27.12.2026 09:02:04 [Event] 1153 grid recipes loaded from 269 files
+27.12.2026 09:02:04 [Event] Grand inventions...
+27.12.2026 09:02:04 [Event] 44 smithing recipes loaded from 43 files
+27.12.2026 09:02:04 [Event] Burning sparks...
+27.12.2026 09:02:04 [Event] 31 clay forming recipes loaded from 31 files
+27.12.2026 09:02:04 [Event] Molded forms...
+27.12.2026 09:02:04 [Event] 12 knapping recipes loaded from 12 files
+27.12.2026 09:02:04 [Event] Simple tools...
+27.12.2026 09:02:04 [Event] 90 barrel recipe recipes loaded from 41 files
+27.12.2026 09:02:04 [Notification] Tags registry was locked.
+27.12.2026 09:02:04 [Notification] Entering runphase AssetsFinalize
+27.12.2026 09:02:04 [Event] Server assets loaded, parsed, registered and finalized
+27.12.2026 09:02:04 [Event] Initialising systems...
+27.12.2026 09:02:04 [Notification] Entering runphase LoadGamePre
+27.12.2026 09:02:04 [Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+27.12.2026 09:02:04 [Notification] [walkman] SelfTestOnStart is on: the self-test will run once the world is loaded.
+27.12.2026 09:02:04 [Notification] Started 127 systems on Server:
+27.12.2026 09:02:04 [Notification]     Mod 'VSEssentials.dll' (game):
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.Core
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenTerra
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenSnowLayer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.EntityPartitioning
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ErrorReporter
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+27.12.2026 09:02:04 [Notification]         FluffyClouds.FluffyCloudsModSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+27.12.2026 09:02:04 [Notification]         Vintagestory.Essentials.PathfindSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.Essentials.PathFindDebug
+27.12.2026 09:02:04 [Notification]         Vintagestory.Essentials.PathfindingAsync
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.JsonExport
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenMaps
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenRockStrataNew
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenHotSprings
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenCreatures
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.AiRuntimeConfig
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemEmotes
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.LeafBlockDecay
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.POIRegistry
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.RoomRegistry
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.WeatherSystemCommands
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.WeatherSystemServer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.WorldMapManager
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenDeposits
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.LoadColorMaps
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenCaves
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenStructures
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.WgenCommands
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenBlockLayers
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenPonds
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ClothManager
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenRivulets
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenLightSurvival
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+27.12.2026 09:02:04 [Notification]     Mod 'VSSurvivalMod.dll' (survival):
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemControlPoints
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.Systems.StoryLockableDoor
+27.12.2026 09:02:04 [Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.UpgradeTasks
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.NpcControl
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.MyceliumSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.FishingSupportModSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemGliding
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.Timeswitch
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemAuction
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.Core
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.CharacterSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.CustomSpawnConditions
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.VariablesModSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModsystemElevator
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ActivityModSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ActivityEditorSystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemFarming
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemTutorial
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemNightVision
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.TobiasTeleporter
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModJournal
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModLootRandomizer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemRifts
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSleeping
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.TeleporterManager
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModTemperature
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.SystemTemporalStability
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemWearableStats
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemEditableBook
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenDungeons
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.GenStoryStructures
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.WgenCommandsExt
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenDevastationLayer
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.RecipeLoader
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemOreMap
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemSnowballs
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.HumanoidOutfits
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+27.12.2026 09:02:04 [Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+27.12.2026 09:02:04 [Notification]     Mod 'VSCreativeMod.dll' (creative):
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.Core
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+27.12.2026 09:02:04 [Notification]         Vintagestory.ServerMods.GenLightCreative
+27.12.2026 09:02:04 [Notification]     Mod 'vintagedoctor_1.16.0.zip' (vintagedoctor):
+27.12.2026 09:02:04 [Notification]         VintageDoctor.VintageDoctorSystem
+27.12.2026 09:02:04 [Notification]     Mod 'walkman_1.0.3.zip' (walkman):
+27.12.2026 09:02:04 [Notification]         Walkman.WalkmanModSystem
+27.12.2026 09:02:04 [Event] 26 traits loaded from 1 files
+27.12.2026 09:02:04 [Event] 6 classes loaded from 1 files
+27.12.2026 09:02:07 [Notification] Server map set
+27.12.2026 09:02:07 [Event] A world unbroken...
+27.12.2026 09:02:07 [Notification] Entering runphase GameReady
+27.12.2026 09:02:07 [Notification] Entering runphase WorldReady
+27.12.2026 09:02:07 [Event] The center unfolding...
+27.12.2026 09:02:07 [Event] Starting world generators...
+27.12.2026 09:02:12 [Notification] Reloaded 35 tree generators
+27.12.2026 09:02:12 [Event] Loading 7x7x8 spawn chunks...
+27.12.2026 09:02:12 [Event] 0% (49 in queue)
+27.12.2026 09:02:12 [Event] The carved mountains...
+27.12.2026 09:02:15 [Notification] Dungeon with 91 schematics generated
+27.12.2026 09:02:16 [Event] 0% (49 in queue)
+27.12.2026 09:02:16 [Event] The rolling hills...
+27.12.2026 09:02:18 [Event] 0% (81 in queue)
+27.12.2026 09:02:18 [Event] The sheer cliffs...
+27.12.2026 09:02:19 [Event] 0% (116 in queue)
+27.12.2026 09:02:19 [Event] The endless plains...
+27.12.2026 09:02:21 [Event] 0% (153 in queue)
+27.12.2026 09:02:21 [Event] The winter snows...
+27.12.2026 09:02:22 [Event] 0% (178 in queue)
+27.12.2026 09:02:22 [Event] And scorching deserts...
+27.12.2026 09:02:23 [Event] Begin game ticking...
+27.12.2026 09:02:23 [Event] ... it calls to you
+27.12.2026 09:02:23 [Notification] Entering runphase RunGame
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS item walkman registered as ItemWalkman
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS walkman in the Walkman creative tab
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS walkman has a shape
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS walkman stacks to 1
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS every Walkman item is in its creative tab
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS creative tab name translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS recipe ingredient game:ingot-copper exists
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS recipe ingredient game:gear-rusty exists
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS recipe ingredient game:leather-normal-plain exists
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS recipe ingredient game:clearquartz exists
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS Walkman crafting recipe loaded with a resolved output
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'item-walkman' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'itemdesc-walkman' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'help-playpause' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'help-menu' translated
+27.12.2026 09:02:23 [Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at Vintagestory.API.Config.TranslationService.TryFormat(String value, Object[] args) in VintagestoryApi\Localization\TranslationService.cs:line 227
+27.12.2026 09:02:23 [Warning] Translation string format exception thrown for: "YouTube Music app (Pear Desktop) not found at {0}:{1}. Start the app and turn on its API Server plugin."
+   Args were: 
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'status-offline' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'status-needsauth' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'gui-title' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'gui-help' translated
+27.12.2026 09:02:23 [Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+   at System.String.FormatHelper(IFormatProvider provider, String format, ReadOnlySpan`1 args)
+   at Vintagestory.API.Config.TranslationService.TryFormat(String value, Object[] args) in VintagestoryApi\Localization\TranslationService.cs:line 227
+27.12.2026 09:02:23 [Warning] Translation string format exception thrown for: "{0} is listening to: {1}"
+   Args were: 
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'hud-other' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanplay' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS lang 'hotkey-walkmanmenu' translated
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS other player's HUD line
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS offline status names the address
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVM'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://www.youtube.com/watch?feature=share&v=dQw4w9WgXcQ'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://youtu.be/dQw4w9WgXcQ?si=abc'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://youtube.com/shorts/dQw4w9WgXcQ'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'dQw4w9WgXcQ'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/playlist?list=PL123'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'never gonna give you up'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'Radioactive'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'radioactive'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'RADIOACTIVE'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'rock-n-roll'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'self-titled'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'Rock-n-Roll'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'Summertime1'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from '99-problems'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'abcdefghijK'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'a-bC3_dE-f1'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://youtu.be/rock-n-roll'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from 'https://music.youtube.com/watch?v=short'
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS video id from ''
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS search words are not a link
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS a playlist link is a link
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS song JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS song JSON with null album and no isPaused
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS empty body = nothing playing
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS broken JSON = nothing playing
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS volume JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS app's untracked 0 keeps the last known volume
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS muted 0 is believed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS first ever reading of 0 is believed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS a real volume replaces the remembered one
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS unreadable volume keeps the remembered one
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS shuffle JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS repeat JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS like JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS token JSON parsed
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS search result: top song id
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS search result without songs
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS clock runs while playing
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS stale position from the app is ignored
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS fresh close position keeps the clock smooth
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS a seek in the app moves the clock
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS pause stops at the app's position
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS resume continues from there
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS new song starts from its own position
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS clock never passes the song's length
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS time 0:05
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS time 3:54
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS time 1:01:01
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS clean: tags made harmless
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS clean: control characters and spaces
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS clean: cut to 80 characters
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS line: title - artist
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS line: no artist
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS line: empty packet clears
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: off and on again within a moment shows the song
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: a song that comes too soon is shown a moment later
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: of many quick songs the last one stays
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: stopping while a song waits shows nothing
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: a song after that is shown
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS sharing: songs further apart come at once
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS shared line stored on the entity
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS empty packet removes the shared line
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS server allows sharing by default
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS players share by default
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] INFO fake YouTube Music API on http://127.0.0.1:41487/
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS without a token the app answers 401
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS connect: token received
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS connect used our client id
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS song read with the token
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS play/pause toggles
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS volume capped at 100 and read back
+27.12.2026 09:02:23 [Notification] [walkman] [selftest] PASS seek forward sends seconds
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS play a link: queued after the current song, then skipped to it
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS search: top result
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS repeat switches
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS nothing playing = 204
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS app says no = denied
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] PASS app not running = offline, quickly
+27.12.2026 09:02:24 [Notification] [walkman] [selftest] DONE 102 passed, 0 failed (game 1.22.8)
+27.12.2026 09:02:24 [Notification] Starting server threads
+27.12.2026 09:02:24 [Event] Dedicated Server now running on Port 42420 and all ips!
+27.12.2026 09:02:24 [Event] Return again.
+27.12.2026 09:02:24 [Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+27.12.2026 09:02:28 [Notification] [vintagedoctor] Check-up after start-up: nothing wrong (51 ms to read the logs and folders).
+27.12.2026 09:02:34 [Warning] Server overloaded. A tick took 650ms to complete.

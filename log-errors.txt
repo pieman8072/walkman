@@ -1,0 +1,6 @@
+27.12.2026 09:02:23 [Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+27.12.2026 09:02:23 [Server Error] Exception: Index (zero based) must be greater than or equal to zero and less than the size of the argument list.
+27.12.2026 09:02:23 [Server Warning] Translation string format exception thrown for: "YouTube Music app (Pear Desktop) not found at {0}:{1}. Start the app and turn on its API Server plugin."
+27.12.2026 09:02:23 [Server Warning] Translation string format exception thrown for: "{0} is listening to: {1}"
+27.12.2026 09:02:23 [Warning] Translation string format exception thrown for: "YouTube Music app (Pear Desktop) not found at {0}:{1}. Start the app and turn on its API Server plugin."
+27.12.2026 09:02:23 [Warning] Translation string format exception thrown for: "{0} is listening to: {1}"
