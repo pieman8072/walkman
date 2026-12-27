@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using System.Text;
 using ProtoBuf;
 using Vintagestory.API.Common.Entities;
@@ -10,6 +12,66 @@ namespace Walkman
     {
         public string Title;
         public string Artist;
+    }
+
+    /// <summary>
+    /// Server side: at most four songs a second from one player. A song that comes too soon waits for its turn instead of
+    /// being thrown away, so what the others see is always the last thing the player sent: clients send a song only once,
+    /// so a lost one stayed hidden until the next. Clearing the line is never held back.
+    /// </summary>
+    public class SharingLimiter
+    {
+        public const int GapMs = 250;
+
+        private readonly Func<long> clock;
+        private readonly Action<Action, int> later;
+        private readonly Action<string, NowPlayingPacket> show;
+        private readonly Dictionary<string, long> lastMs = new Dictionary<string, long>();
+        /// <summary>Players with a timer running and the song it will show (null = cleared in the meantime).</summary>
+        private readonly Dictionary<string, NowPlayingPacket> waiting = new Dictionary<string, NowPlayingPacket>();
+
+        /// <param name="clock">Milliseconds now.</param>
+        /// <param name="later">Runs something after so many milliseconds.</param>
+        /// <param name="show">Shows (or clears) the line of the player with this uid.</param>
+        public SharingLimiter(Func<long> clock, Action<Action, int> later, Action<string, NowPlayingPacket> show)
+        {
+            this.clock = clock;
+            this.later = later;
+            this.show = show;
+        }
+
+        public void Received(string uid, NowPlayingPacket packet)
+        {
+            bool timer = waiting.ContainsKey(uid);
+            if (packet?.Title == null)
+            {
+                if (timer) waiting[uid] = null;
+                show(uid, null);
+                return;
+            }
+            long wait = lastMs.TryGetValue(uid, out long last) ? last + GapMs - clock() : 0;
+            if (!timer && wait <= 0)
+            {
+                lastMs[uid] = clock();
+                show(uid, packet);
+                return;
+            }
+            waiting[uid] = packet;
+            if (!timer) later(() => ShowWaiting(uid), (int)wait);
+        }
+
+        private void ShowWaiting(string uid)
+        {
+            if (!waiting.Remove(uid, out NowPlayingPacket packet) || packet == null) return;
+            lastMs[uid] = clock();
+            show(uid, packet);
+        }
+
+        public void Forget(string uid)
+        {
+            lastMs.Remove(uid);
+            waiting.Remove(uid);
+        }
     }
 
     public static class NowPlaying

@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.API.Server;
@@ -22,7 +21,7 @@ namespace Walkman
         public static ServerConfig Config { get; private set; } = new ServerConfig();
 
         private ICoreServerAPI sapi;
-        private readonly Dictionary<string, long> lastPacketMs = new Dictionary<string, long>();
+        private SharingLimiter limiter;
 
         public WalkmanClient Client { get; private set; }
 
@@ -55,13 +54,15 @@ namespace Walkman
             }
             Config = config;
 
+            limiter = new SharingLimiter(() => sapi.World.ElapsedMilliseconds, (run, ms) => sapi.Event.RegisterCallback(_ => run(), ms),
+                (uid, packet) => NowPlaying.Apply(sapi.World.PlayerByUid(uid)?.Entity, Config.AllowSharing ? packet : null));
             sapi.Network.GetChannel(ChannelName).SetMessageHandler<NowPlayingPacket>(OnNowPlaying);
             // A shared line must never outlive the session it came from.
             sapi.Event.PlayerJoin += p => NowPlaying.Apply(p?.Entity, null);
             sapi.Event.PlayerDisconnect += p =>
             {
                 NowPlaying.Apply(p?.Entity, null);
-                if (p != null) lastPacketMs.Remove(p.PlayerUID);
+                if (p != null) limiter.Forget(p.PlayerUID);
             };
 
             if (config.SelfTestOnStart)
@@ -74,11 +75,7 @@ namespace Walkman
         private void OnNowPlaying(IServerPlayer fromPlayer, NowPlayingPacket packet)
         {
             if (fromPlayer?.Entity == null) return;
-            long now = sapi.World.ElapsedMilliseconds;
-            // Clients only send on change; anything faster than 4 a second is dropped (a cleared line always goes through).
-            if (packet?.Title != null && lastPacketMs.TryGetValue(fromPlayer.PlayerUID, out long last) && now - last < 250) return;
-            lastPacketMs[fromPlayer.PlayerUID] = now;
-            NowPlaying.Apply(fromPlayer.Entity, Config.AllowSharing ? packet : null);
+            limiter.Received(fromPlayer.PlayerUID, packet);
         }
 
         public override void StartClientSide(ICoreClientAPI capi)

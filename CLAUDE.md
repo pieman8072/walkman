@@ -14,7 +14,8 @@ Follow the project's mod workflow (`claude/mod-workflow.md` in the Claude projec
   the menu is open**; extras (volume, shuffle, repeat, like) every 3rd poll. All HTTP on the thread pool, results via
   `capi.Event.EnqueueMainThreadTask`. Config: `ModConfig/walkman-client.json` (host, port, token, share/HUD switches).
 - Sharing: client sends `NowPlayingPacket` on change (empty = clear); server cleans it (`NowPlaying.Clean`: no < >, control chars, 80 chars),
-  stores it in the player entity's watched attribute `walkmanNowPlaying`, clears it on join/leave. Others see it in the HUD
+  stores it in the player entity's watched attribute `walkmanNowPlaying`, clears it on join/leave. `SharingLimiter` allows 4 songs
+  a second per player; one that comes too soon waits for its turn (clients send a song only once, so never drop one). Others see it in the HUD
   when they look at the player. Server config `ModConfig/walkman.json` `AllowSharing`.
 
 ## Testing

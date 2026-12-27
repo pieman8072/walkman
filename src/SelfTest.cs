@@ -119,7 +119,14 @@ namespace Walkman
                 ("Radioactive", null),   // eleven letters, but a song title
                 ("radioactive", null),
                 ("RADIOACTIVE", null),
+                ("rock-n-roll", null),   // eleven characters with hyphens or a number, but words
+                ("self-titled", null),
+                ("Rock-n-Roll", null),
+                ("Summertime1", null),
+                ("99-problems", null),
                 ("abcdefghijK", "abcdefghijK"),
+                ("a-bC3_dE-f1", "a-bC3_dE-f1"),
+                ("https://youtu.be/rock-n-roll", "rock-n-roll"),   // in a link it is an id, whatever it looks like
                 ("https://music.youtube.com/watch?v=short", null),
                 ("", null)
             };
@@ -193,6 +200,17 @@ namespace Walkman
             Check("line: no artist", NowPlaying.LineFor(new NowPlayingPacket { Title = "Song" }) == "Song", "");
             Check("line: empty packet clears", NowPlaying.LineFor(new NowPlayingPacket()) == null && NowPlaying.LineFor(null) == null, "");
 
+            // What the others see after a quick series of packets, with a clock of our own. Every step: at this time (ms) this title, null = stopped.
+            Check("sharing: off and on again within a moment shows the song", Shown((0, "A"), (1000, null), (1100, "A")) == "0:A 1000:- 1100:A",
+                Shown((0, "A"), (1000, null), (1100, "A")));
+            Check("sharing: a song that comes too soon is shown a moment later", Shown((0, "A"), (100, "B")) == "0:A 250:B", Shown((0, "A"), (100, "B")));
+            Check("sharing: of many quick songs the last one stays", Shown((0, "A"), (50, "B"), (100, "C"), (200, "D")) == "0:A 250:D",
+                Shown((0, "A"), (50, "B"), (100, "C"), (200, "D")));
+            Check("sharing: stopping while a song waits shows nothing", Shown((0, "A"), (100, "B"), (150, null)) == "0:A 150:-", Shown((0, "A"), (100, "B"), (150, null)));
+            Check("sharing: a song after that is shown", Shown((0, "A"), (100, "B"), (150, null), (180, "C")) == "0:A 150:- 250:C",
+                Shown((0, "A"), (100, "B"), (150, null), (180, "C")));
+            Check("sharing: songs further apart come at once", Shown((0, "A"), (250, "B"), (600, "C")) == "0:A 250:B 600:C", Shown((0, "A"), (250, "B"), (600, "C")));
+
             EntityProperties type = sapi.World.EntityTypes.FirstOrDefault(t => t?.Code != null);
             if (type == null) { Fail("an entity type to test on", "none"); return; }
             Entity e = sapi.World.ClassRegistry.CreateEntity(type);
@@ -204,6 +222,21 @@ namespace Walkman
                 e.WatchedAttributes.GetString(WalkmanModSystem.NowPlayingAttr) ?? "");
             Check("server allows sharing by default", new ServerConfig().AllowSharing, "");
             Check("players share by default", new ClientConfig().ShareNowPlaying, "");
+        }
+
+        /// <summary>Sends packets through the limiter with a clock of its own and writes down when what was shown.</summary>
+        private static string Shown(params (long at, string title)[] packets)
+        {
+            long now = 0;
+            var timers = new List<(long at, Action run)>();
+            var seen = new List<string>();
+            var limiter = new SharingLimiter(() => now, (run, ms) => timers.Add((now + ms, run)), (uid, p) => seen.Add(now + ":" + (p?.Title ?? "-")));
+            for (int i = 0; now <= 2000; now += 10)
+            {
+                foreach (var t in timers.Where(t => t.at <= now).ToList()) { timers.Remove(t); t.run(); }
+                for (; i < packets.Length && packets[i].at <= now; i++) limiter.Received("uid", new NowPlayingPacket { Title = packets[i].title });
+            }
+            return string.Join(" ", seen);
         }
 
         // ---------------- HTTP against a fake YouTube Music app ----------------

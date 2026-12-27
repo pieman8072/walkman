@@ -94,8 +94,12 @@ namespace Walkman
         }
 
         private static readonly Regex IdRx = new Regex("^[A-Za-z0-9_-]{11}$");
-        /// <summary>Eleven letters that are plainly a word ("Radioactive"), not an id: real ids mix capitals and digits.</summary>
-        private static readonly Regex WordRx = new Regex("^(?:[A-Z]?[a-z]+|[A-Z]+)$");
+        /// <summary>
+        /// Eleven characters that are plainly words ("Radioactive", "rock-n-roll", "Summertime1", "99-problems"), not an id:
+        /// real ids mix capitals and digits. About 1 real id in 1400 looks like this too: it is searched for, and its link always works.
+        /// </summary>
+        private const string Word = "(?:(?:[A-Z]?[a-z]+|[A-Z]+)[0-9]*|[0-9]+)";
+        private static readonly Regex WordRx = new Regex("^" + Word + "(?:-" + Word + ")*$");
         private static readonly Regex VParamRx = new Regex(@"[?&]v=([A-Za-z0-9_-]{11})(?:[&#]|$)");
         private static readonly Regex PathIdRx = new Regex(@"(?:youtu\.be/|/shorts/|/embed/|/live/)([A-Za-z0-9_-]{11})(?:[?&#/]|$)");
 
